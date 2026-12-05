@@ -1,5 +1,5 @@
 {
-  "indice": 266,
+  "indice": 267,
   "publicados": [
     {
       "codigo": "429",
@@ -3444,12 +3444,19 @@
       "ig_reel": "✅ 18392987356225863",
       "youtube": "✅ q_Wkmuzv8dA",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "604",
+      "data": "2026-12-05T22:17:52.817Z",
+      "formato_principal": "reel",
+      "deduplicado": true,
+      "observacao": "não republicado: publicação equivalente encontrada no Facebook (512040582222121_1785550926913414)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
-  "indiceVenda": 18,
-  "contadorNaoLoc": 143,
+  "indiceVenda": 19,
+  "contadorNaoLoc": 144,
   "indiceCapt": 0,
-  "contadorFormato": 38
+  "contadorFormato": 39
 }
