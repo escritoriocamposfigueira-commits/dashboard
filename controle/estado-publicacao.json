@@ -1,5 +1,5 @@
 {
-  "indice": 274,
+  "indice": 275,
   "publicados": [
     {
       "codigo": "429",
@@ -3570,6 +3570,23 @@
       "ig_reel": "✅ 18153702706555001",
       "youtube": "✅ eHoJQ_hnQiM",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "609",
+      "data": "2026-12-09T04:06:39.645Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-remy-aprovada",
+      "modelo_video": "imovel-v2-narrado-30s",
+      "arquivo_video": "public/videos-remotion-imoveis-v2-narrados/CF-609-LOCACAO-NARRADO.mp4",
+      "finalidade_video": "locacao",
+      "fb_feed": "—",
+      "fb_story": "✅ 1142934805182948",
+      "fb_reel": "✅ 1791158809685959",
+      "ig_feed": "—",
+      "ig_story": "✅ 18157511374491605",
+      "ig_reel": "✅ 18081911939747948",
+      "youtube": "✅ rJMs9kfh1ZI",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
@@ -3577,5 +3594,5 @@
   "indiceVenda": 22,
   "contadorNaoLoc": 148,
   "indiceCapt": 0,
-  "contadorFormato": 46
+  "contadorFormato": 47
 }
