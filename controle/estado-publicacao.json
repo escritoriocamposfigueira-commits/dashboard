@@ -1,5 +1,5 @@
 {
-  "indice": 297,
+  "indice": 298,
   "publicados": [
     {
       "codigo": "429",
@@ -3961,12 +3961,29 @@
       "ig_reel": "✅ 18282104380305899",
       "youtube": "✅ nIMFt-ngzkQ",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CAPT-LOCACAO-PROPRIETARIO",
+      "data": "2026-12-19T23:52:36.375Z",
+      "formato_principal": "reel",
+      "trilha": "audio-original-aprovado",
+      "modelo_video": "captacao-profissional-pronta",
+      "arquivo_video": "public/captacao-videos/CAPT-LOCACAO-PROPRIETARIO-30S.mp4",
+      "finalidade_video": "captacao",
+      "fb_feed": "—",
+      "fb_story": "✅ 1926646075180117",
+      "fb_reel": "✅ 1804907638311076",
+      "ig_feed": "—",
+      "ig_story": "✅ 17868879663695132",
+      "ig_reel": "✅ 17964183801268327",
+      "youtube": "✅ JLE0jwv-RWg",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 32,
-  "contadorNaoLoc": 161,
+  "contadorNaoLoc": 162,
   "indiceCapt": 0,
-  "contadorFormato": 69
+  "contadorFormato": 70
 }
