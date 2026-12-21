@@ -21,6 +21,7 @@ const {
   carregarCodigosInativos,
   filtrarCodigosAtivos,
 } = require("./imoveis-inativos");
+const { escolherEditorial } = require("./fila-editorial");
 const { enriquecerLegendaCaptador } = require("../captador/integracao-publicador");
 
 // ── Paths ─────────────────────────────────────────────────────────────────────
@@ -32,6 +33,9 @@ const ALIASES_IMOVEIS_ARQUIVO = path.join(RAIZ, "src/content/aliases-imoveis.jso
 const ESTADO    = path.join(RAIZ, "controle/estado-publicacao.json");
 const PRIORIDADE_VENDAS_ARQUIVO = path.join(RAIZ, "src/content/prioridade-vendas.json");
 const PESOS_FORMATOS_ARQUIVO = path.join(RAIZ, "config/pesos-formatos.json");
+const FILA_EDITORIAL_ARQUIVO = path.join(RAIZ, "src/content/fila-editorial.json");
+const REGRAS_ARQUIVO = path.join(RAIZ, "config/regras-publicacao.json");
+const REGRAS = JSON.parse(fs.readFileSync(REGRAS_ARQUIVO, "utf-8"));
 const CODIGOS_INATIVOS = carregarCodigosInativos();
 const JANELA_DUPLICIDADE_HORAS = 30;
 
@@ -456,13 +460,14 @@ async function youtubeAccessToken() {
   throw new Error("YouTube OAuth: " + JSON.stringify(r.data).slice(0, 140));
 }
 
-async function publicarYouTubeShort(videoPath, caption) {
+async function publicarYouTubeShort(videoPath, caption, editorial = null) {
   const accessToken = await youtubeAccessToken();
   const primeira = (caption || "").split("\n").find((l) => l.trim()) || "Escritório Campos Figueira";
   const titulo = `${primeira.slice(0, 88).trim()} #Shorts`.slice(0, 100);
-  const descricao = `${caption}\n\n#Shorts #imoveis #mogidascruzes #camposfigueira`;
+  const tituloFinal = editorial ? editorial.titulo_youtube.slice(0, 100) : titulo;
+  const descricao = editorial ? editorial.descricao_youtube : `${caption}\n\n#Shorts #imoveis #mogidascruzes #camposfigueira`;
   const meta = JSON.stringify({
-    snippet: { title: titulo, description: descricao, categoryId: "22" },
+    snippet: { title: tituloFinal, description: descricao, categoryId: "22" },
     status: { privacyStatus: "public", selfDeclaredMadeForKids: false },
   });
 
@@ -684,7 +689,7 @@ function registroPublicacaoCompleta(registro) {
   if (registro?.deduplicado) return true;
   const formato = registro?.formato_principal || "feed";
   const canais = formato === "reel"
-    ? ["fb_reel", "fb_story", "ig_reel", "ig_story"]
+    ? [...(String(registro.fb_reel || "").startsWith("— (chega pelo") ? [] : ["fb_reel"]), "fb_story", "ig_reel", "ig_story"]
     : ["fb_feed", "fb_story", "ig_feed", "ig_story"];
   if (typeof registro?.youtube === "string" && !registro.youtube.includes("sem chave YT")) {
     canais.push("youtube");
@@ -748,7 +753,7 @@ function semanaISO(d) {
 
 function tipoAgendado(env = process.env) {
   const tipoManual = String(env.PUBLICACAO_TIPO || "").toLowerCase();
-  if (["venda", "locacao", "captacao", "captacao_semanal", "recuperar_locacao", "auto"].includes(tipoManual)) return tipoManual;
+  if (["venda", "locacao", "captacao", "captacao_semanal", "recuperar_locacao", "editorial", "auto"].includes(tipoManual)) return tipoManual;
 
   const agenda = String(env.GITHUB_SCHEDULE || "");
   if (agenda === "7 15 * * *" || agenda === "0 15 * * *") return "venda";
@@ -880,7 +885,10 @@ async function main() {
   const tipoForcado = tipoAgendado();
   try {
     const codigoManual = String(process.env.PUBLICACAO_CODIGO || "").trim();
-    if (codigoManual) {
+    if (tipoForcado === "editorial") {
+      const fila = JSON.parse(fs.readFileSync(FILA_EDITORIAL_ARQUIVO, "utf-8"));
+      plano = escolherEditorial(fila, estado, REGRAS);
+    } else if (codigoManual) {
       const ordemAtiva = filtrarCodigosAtivos(manifest.ordem, CODIGOS_INATIVOS).map(String);
       const candidatos = ordemAtiva.filter((item) => normalizarCodigoImovel(item) === normalizarCodigoImovel(codigoManual));
       const codigoEscolhido = candidatos.find((item) =>
@@ -897,6 +905,8 @@ async function main() {
       plano = escolherProximo(manifest, estado, tipoForcado);
     }
   } catch (e) {
+    // Na fila editorial, erro nunca pode cair no rodízio antigo.
+    if (tipoForcado === "editorial") throw e;
     console.log("  ⚠️  Rotação falhou, usando modo sequencial:", e.message);
     const ordemAtiva = filtrarCodigosAtivos(manifest.ordem, CODIGOS_INATIVOS);
     if (!ordemAtiva.length) throw new Error("Nenhum imóvel ativo disponível para publicação.");
@@ -909,11 +919,14 @@ async function main() {
     return;
   }
   const codigo    = plano.codigo;
+  const itemEditorial = plano.tipo === "editorial" ? plano.item : null;
   const ehCaptacao = plano.tipo === "captacao" || plano.tipo === "captacao_semanal";
   console.log(`  Tipo: ${plano.tipo}`);
   let urlFeed, caption;
   let captacaoSelecionada = null;
-  if (ehCaptacao) {
+  if (itemEditorial) {
+    caption = itemEditorial.legenda;
+  } else if (ehCaptacao) {
     const art = CAPTACAO[plano.captIdx];
     captacaoSelecionada = art;
     urlFeed = art.url;
@@ -924,7 +937,7 @@ async function main() {
   }
 
   if (!caption) throw new Error(`CF-${codigo}: legenda específica ausente. Publicação bloqueada.`);
-  caption = enriquecerLegendaCaptador(caption, {
+  if (!itemEditorial) caption = enriquecerLegendaCaptador(caption, {
     enabled: process.env.CAPTADOR_ENABLED,
     socialCommentsActive: process.env.CAPTADOR_SOCIAL_COMMENTS_ACTIVE || process.env.MANYCHAT_ACTIVE,
     baseUrl: process.env.CAPTADOR_PAGES_URL,
@@ -945,7 +958,7 @@ async function main() {
       : null;
   const retryAnterior = retryPublicacao?.reg || retryLocacao?.reg || null;
   const formatoPrincipal = formatoDaExecucao(estado, retryAnterior, process.env.PUBLICACAO_FORMATO);
-  const captionVideo = legendaCompactaParaVideo(caption);
+  const captionVideo = itemEditorial ? caption : legendaCompactaParaVideo(caption);
   const captionPublica = formatoPrincipal === "reel" ? captionVideo : caption;
   console.log(`  Formato permanente desta execução: ${formatoPrincipal} (pesos feed=${PESOS_FORMATOS.feed}, reel=${PESOS_FORMATOS.reel})`);
 
@@ -1016,10 +1029,11 @@ async function main() {
     ? resolverVideoCaptacao(RAIZ, captacaoSelecionada)
     : null;
   const finalidadeVideo = plano.tipo === "locacao" ? "locacao" : "venda";
-  const videoImovelPronto = ehCaptacao
+  const videoImovelPronto = ehCaptacao || itemEditorial
     ? null
     : resolverVideoImovelPronto(RAIZ, VIDEOS_IMOVEIS_PRONTOS, ALIASES_IMOVEIS, codigo, finalidadeVideo);
-  const videoPronto = videoCaptacaoPronto || videoImovelPronto;
+  const videoEditorial = itemEditorial ? resolverVideoCaptacao(RAIZ, itemEditorial) : null;
+  const videoPronto = videoEditorial || videoCaptacaoPronto || videoImovelPronto;
   if (!videoPronto) throw new Error(`${codigo}: sem MP4 aprovado para ${plano.tipo}; nenhum canal foi publicado.`);
   const { videoPath, videoUrl } = videoPronto;
   if (!(await aguardarUrl(videoUrl, 12))) {
@@ -1034,9 +1048,10 @@ async function main() {
     data: retryAnterior?.data || new Date().toISOString(),
     formato_principal: formatoPrincipal,
     trilha: ehCaptacao ? "audio-original-aprovado" : "narracao-remy-aprovada",
-    modelo_video: ehCaptacao ? "captacao-profissional-pronta" : "imovel-v2-narrado-30s",
+    modelo_video: itemEditorial ? "editorial" : ehCaptacao ? "captacao-profissional-pronta" : "imovel-v2-narrado-30s",
     arquivo_video: arquivoVideo,
-    finalidade_video: ehCaptacao ? "captacao" : finalidadeVideo,
+    finalidade_video: itemEditorial ? itemEditorial.finalidade : ehCaptacao ? "captacao" : finalidadeVideo,
+    ...(itemEditorial ? { titulo: itemEditorial.titulo_youtube, legenda: itemEditorial.legenda } : {}),
     fb_feed: "—",
     fb_story: "—",
     fb_reel: "—",
@@ -1073,6 +1088,9 @@ async function main() {
   // FB Reel (feed permanente + alcança quem não curte a página) — só quando há vídeo
   if (formatoPrincipal !== "reel") {
     reg.fb_reel = "— (alternância: Feed nesta execução)";
+  } else if (!REGRAS.facebook_reel_direto) {
+    // O Instagram já compartilha o Reel na página; publicar de novo criava cópia com 0 visualização.
+    reg.fb_reel = "— (chega pelo compartilhamento do Instagram)";
   } else if (!manterCanalConcluido("fb_reel")) {
     try {
       reg.fb_reel = "✅ " + await publicarReelFacebook(token, videoPath, captionVideo);
@@ -1122,7 +1140,7 @@ async function main() {
   if (!manterCanalConcluido("youtube")) {
     try {
       if (temChavesYouTube() && videoPath) {
-        reg.youtube = "✅ " + await publicarYouTubeShort(videoPath, captionVideo);
+        reg.youtube = "✅ " + await publicarYouTubeShort(videoPath, captionVideo, itemEditorial);
       } else {
         reg.youtube = temChavesYouTube() ? "— (sem vídeo)" : "— (sem chave YT)";
       }
@@ -1146,7 +1164,7 @@ async function main() {
 
   // ── Avançar fila ──────────────────────────────────────────────────────────
   const canaisObrigatorios = formatoPrincipal === "reel"
-    ? ["fb_reel", "fb_story", "ig_reel", "ig_story"]
+    ? [...(REGRAS.facebook_reel_direto ? ["fb_reel"] : []), "fb_story", "ig_reel", "ig_story"]
     : ["fb_feed", "fb_story", "ig_feed", "ig_story"];
   if (temChavesYouTube()) canaisObrigatorios.push("youtube");
   const publicacaoCompleta = canaisObrigatorios.every((canal) => reg[canal].startsWith("✅"));
@@ -1206,9 +1224,7 @@ async function main() {
     fs.appendFileSync(process.env.GITHUB_OUTPUT, `canais_incompletos=${canaisIncompletos.join(", ")}\n`, "utf8");
   }
 
-  let proximo = "(próxima execução)";
-  try { proximo = escolherProximo(manifest, estado, "auto").codigo; } catch {}
-  console.log(`\n📊 Estado salvo. Próximo previsto: CF-${proximo}`);
+  console.log("\n📊 Estado salvo.");
 }
 
 if (require.main === module) {

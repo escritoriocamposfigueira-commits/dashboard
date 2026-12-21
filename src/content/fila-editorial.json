@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ENSINO-METRAGEM",
+    "finalidade": "ensino",
+    "aprovado": false,
+    "arquivo_video": "public/editorial/metragem-da-escritura.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/editorial/metragem-da-escritura.mp4",
+    "titulo_youtube": "A metragem do terreno bate com a escritura? | Mogi das Cruzes",
+    "legenda": "A metragem do seu terreno bate com a escritura?\n\nSe os números não batem, a primeira coisa é medir em campo. Depois a gente compara o levantamento com os documentos e vê se cabe uma retificação de área.\n\nConhece alguém com terreno em Mogi que nunca conferiu isso? Manda este vídeo pra essa pessoa.\n\n💬 Comente LAUDO para falar com a engenharia.\nEng. Civil Henrique Figueira · CREA-SP 5071798964\nCRECI 043.649-J\n\n#mogidascruzes #regularizacaodeimoveis #escritura #engenhariacivil #terreno",
+    "descricao_youtube": "O que fazer quando a medida do terreno é diferente da que está na escritura: medir em campo, comparar com os documentos e verificar se cabe retificação de área.\n\nEng. Civil Henrique Figueira, CREA-SP 5071798964\nEscritório Campos Figueira, Mogi das Cruzes. CRECI 043.649-J\nWhatsApp: https://wa.me/551123785643\n\n#mogidascruzes #escritura #regularizacao"
+  },
+  {
+    "id": "IMOVEL-574",
+    "finalidade": "venda",
+    "aprovado": false,
+    "arquivo_video": "public/videos-remotion-imoveis-v2-narrados/CF-574-VENDA-NARRADO.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/videos-remotion-imoveis-v2-narrados/CF-574-VENDA-NARRADO.mp4",
+    "titulo_youtube": "Casa térrea com 3 dormitórios em Suzano por R$ 395.000 | Parque Maria Helena",
+    "legenda": "Casa térrea no Parque Maria Helena, em Suzano, por R$ 395.000.\n\nTrês dormitórios, sala e cozinha americana integradas, garagem para 2 carros e um espaço gourmet com churrasqueira e forno a lenha.\nAceita financiamento bancário.\n\nChurrasqueira ou forno a lenha: qual você estrearia primeiro?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-574\n\n#suzano #casaavenda #altotiete #casaterrea #imoveissuzano",
+    "descricao_youtube": "Casa térrea à venda no Parque Maria Helena, Suzano. R$ 395.000, 3 dormitórios, espaço gourmet com churrasqueira e forno a lenha, 2 vagas. Aceita financiamento bancário.\n\nFotos e detalhes: https://www.escritoriocamposfigueira.com.br/imovel/CF-574\nWhatsApp: https://wa.me/551123785643\nRef. CF-574. CRECI 043.649-J\n\n#suzano #casaavenda #altotiete",
+    "codigo_imovel": "CF-574"
+  },
+  {
+    "id": "ENSINO-VENDA-PARADA",
+    "finalidade": "ensino",
+    "aprovado": false,
+    "arquivo_video": "public/editorial/venda-parada.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/editorial/venda-parada.mp4",
+    "titulo_youtube": "Imóvel à venda e ninguém liga? Olhe isto antes de baixar o preço",
+    "legenda": "Seu imóvel está à venda e ninguém liga?\n\nAntes de baixar o preço, olhe o anúncio com calma: a avaliação está certa? As fotos são claras? Dá para conhecer o espaço antes da visita?\n\nO que mais te faz desistir de um anúncio: foto ruim ou falta de preço?\n\n💬 Comente AVALIAR para falar com a equipe.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J\n\n#mogidascruzes #venderimovel #imobiliariamogi #avaliacaodeimoveis #altotiete",
+    "descricao_youtube": "O que conferir no anúncio antes de baixar o preço do imóvel: avaliação, fotos claras e tour 360°.\n\nEscritório Campos Figueira, Mogi das Cruzes. CRECI 043.649-J\nWhatsApp: https://wa.me/551123785643\n\n#mogidascruzes #venderimovel #imoveis"
+  },
+  {
+    "id": "ENSINO-LOCACAO",
+    "finalidade": "ensino",
+    "aprovado": false,
+    "arquivo_video": "public/editorial/locacao-sem-dor-de-cabeca.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/editorial/locacao-sem-dor-de-cabeca.mp4",
+    "titulo_youtube": "Alugou o imóvel e virou dor de cabeça? Como a gente cuida da locação",
+    "legenda": "Alugou seu imóvel e virou dor de cabeça?\n\nAnálise do inquilino, contrato e vistoria com tour 360°. Depois, os repasses e demonstrativos ficam no seu celular, pela Área do Cliente.\n\nTem um amigo que administra aluguel sozinho? Manda pra ele.\n\n💬 Comente AVALIAR para falar com a equipe.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J\n\n#mogidascruzes #administracaodeimoveis #aluguel #proprietario #imobiliariamogi",
+    "descricao_youtube": "Como funciona a administração de locação no Escritório Campos Figueira: análise do inquilino, contrato, vistoria com tour 360° e repasses acompanhados pelo celular.\n\nMogi das Cruzes. CRECI 043.649-J\nWhatsApp: https://wa.me/551123785643\n\n#mogidascruzes #aluguel #administracaodeimoveis"
+  },
+  {
+    "id": "IMOVEL-576",
+    "finalidade": "venda",
+    "aprovado": false,
+    "arquivo_video": "public/videos-remotion-imoveis-v2-narrados/CF-576-VENDA-NARRADO.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/videos-remotion-imoveis-v2-narrados/CF-576-VENDA-NARRADO.mp4",
+    "titulo_youtube": "Casa com 4 dormitórios em Mogi das Cruzes por R$ 450.000 | Conjunto do Bosque",
+    "legenda": "Casa com 4 dormitórios no Conjunto do Bosque, em Mogi das Cruzes, por R$ 450.000.\n\nUma suíte, cozinha integrada à sala de jantar, garagem para 2 carros e área de lazer com churrasqueira no piso de cima.\nAceita financiamento bancário.\n\nMarca quem sempre fica com a churrasqueira na família.\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-576\n\n#mogidascruzes #casaavenda #imoveismogi #casacomchurrasqueira #altotiete",
+    "descricao_youtube": "Casa à venda no Conjunto do Bosque, Mogi das Cruzes. R$ 450.000, 4 dormitórios (1 suíte), 2 vagas, área de lazer com churrasqueira. Aceita financiamento bancário.\n\nFotos e detalhes: https://www.escritoriocamposfigueira.com.br/imovel/CF-576\nWhatsApp: https://wa.me/551123785643\nRef. CF-576. CRECI 043.649-J\n\n#mogidascruzes #casaavenda #imoveis",
+    "codigo_imovel": "CF-576"
+  }
+]

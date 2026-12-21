@@ -101,6 +101,7 @@ function resolvePending(state) {
   const videos = readJson(path.join("src", "content", "videos-imoveis.json"));
   const captions = readJson(path.join("src", "content", "captions-imoveis.json"));
   const captures = readJson(path.join("src", "content", "captacao.json"));
+  const editorial = readJson(path.join("src", "content", "fila-editorial.json"));
   const aliases = readJson(path.join("src", "content", "aliases-imoveis.json"));
   const activatedAt = Date.parse(state.activated_at);
   const pending = [];
@@ -119,6 +120,12 @@ function resolvePending(state) {
       continue;
     }
     if (String(publication.codigo).startsWith("CAPT-")) continue;
+    if (publication.modelo_video === "editorial") {
+      const item = editorial.find((entry) => entry.id === publication.codigo);
+      if (!item || publication.arquivo_video !== item.arquivo_video) continue;
+      pending.push({ key, code: publication.codigo, date: publication.data, video: path.join(ROOT, item.arquivo_video), caption: item.legenda });
+      continue;
+    }
 
     if (publication.modelo_video !== "imovel-v2-narrado-30s") continue;
     const purpose = publication.finalidade_video

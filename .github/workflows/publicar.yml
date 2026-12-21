@@ -1,24 +1,22 @@
 name: Publicar imóveis (servidor 24h)
 
 # Servidor 24h grátis do GitHub. Publica sozinho com o PC desligado.
-# Grade semanal em horário de Brasília (UTC-3):
-# venda diária, locação diária, 1 locação extra, 2 captações rotativas,
-# e recuperação diária. Captação fixa somente quando houver vídeo aprovado.
+# Regras aprovadas em 21/12/2026 (config/regras-publicacao.json):
+# no máximo 1 vídeo por dia, só vídeo inédito e aprovado, entre 11h e 21h de Brasília.
+# O GitHub atrasa os horários agendados em várias horas; por isso há muitas chances
+# por dia, e o script decide se ainda falta publicar. Fora do horário, não publica.
 on:
   schedule:
-    - cron: "7 15 * * *"      # Venda — 12:07 BRT; Status WhatsApp às 12:30
-    - cron: "7 19 * * *"      # Locação — 16:07 BRT; Status WhatsApp às 16:30
-    - cron: "0 21 * * 1"      # Locação extra — segunda, 18:00 BRT
-    - cron: "10 21 * * 3,6"   # Captação — quarta e sábado, 18:10 BRT
-    - cron: "30 22 * * *"     # Recuperação de canal da locação — 19:30 BRT
+    - cron: "7,37 10-23 * * *"
   workflow_dispatch:
     inputs:
       tipo_publicacao:
         description: "Fila a executar"
         required: false
         type: choice
-        default: venda
+        default: editorial
         options:
+          - editorial
           - venda
           - locacao
           - captacao
@@ -42,7 +40,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Decide sem baixar os 3 GB de vídeos.
+  checar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      publicar: ${{ steps.fila.outputs.publicar }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            config
+            controle
+            src/content
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - id: fila
+        env:
+          PUBLICACAO_TIPO: ${{ inputs.tipo_publicacao || 'editorial' }}
+        run: node scripts/checar-fila-editorial.js
+
   publicar:
+    needs: checar
+    if: ${{ needs.checar.outputs.publicar == 'true' }}
     runs-on: ubuntu-latest
     steps:
       - name: Baixar o catálogo de vídeos aprovados
@@ -63,7 +86,7 @@ jobs:
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           GITHUB_SCHEDULE: ${{ github.event.schedule }}
-          PUBLICACAO_TIPO: ${{ inputs.tipo_publicacao || '' }}
+          PUBLICACAO_TIPO: ${{ inputs.tipo_publicacao || 'editorial' }}
           PUBLICACAO_CODIGO: ${{ inputs.codigo_imovel || '' }}
           PUBLICACAO_FORCAR: ${{ inputs.forcar_republicacao || 'false' }}
           PUBLICACAO_FORMATO: reel
