@@ -1,5 +1,5 @@
 {
-  "indice": 299,
+  "indice": 300,
   "publicados": [
     {
       "codigo": "429",
@@ -3995,12 +3995,29 @@
       "ig_reel": "✅ 18120382679012310",
       "youtube": "✅ dozdlS8YRpk",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "526",
+      "data": "2026-12-21T22:34:42.848Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-remy-aprovada",
+      "modelo_video": "imovel-v2-narrado-30s",
+      "arquivo_video": "public/videos-remotion-imoveis-v2-narrados/CF-526-VENDA-NARRADO.mp4",
+      "finalidade_video": "venda",
+      "fb_feed": "—",
+      "fb_story": "✅ 1192534516644109",
+      "fb_reel": "✅ 1807202781414895",
+      "ig_feed": "—",
+      "ig_story": "✅ 18123937306791122",
+      "ig_reel": "✅ 17975035946962252",
+      "youtube": "✅ 4huxU6qxrmg",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
-  "indiceVenda": 33,
-  "contadorNaoLoc": 163,
+  "indiceVenda": 34,
+  "contadorNaoLoc": 164,
   "indiceCapt": 0,
-  "contadorFormato": 71
+  "contadorFormato": 72
 }
