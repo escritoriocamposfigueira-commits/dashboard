@@ -422,14 +422,30 @@ async function publicarVideoInstagram(token, dados, rotulo) {
   }
 }
 
-function publicarReelInstagram(token, videoUrl, caption) {
+// Voz sintética realista exige o rótulo de IA da Meta e a declaração do YouTube.
+// O item da fila informa isso com "voz_ia": true.
+function rotuloIaInstagram(item) {
+  return item?.voz_ia === true ? { is_ai_generated: true } : {};
+}
+
+function statusYouTube(item) {
+  return {
+    privacyStatus: "public",
+    selfDeclaredMadeForKids: false,
+    ...(item?.voz_ia === true ? { containsSyntheticMedia: true } : {}),
+  };
+}
+
+function publicarReelInstagram(token, videoUrl, caption, item = null) {
   return publicarVideoInstagram(token, {
-    media_type: "REELS", video_url: videoUrl, caption, share_to_feed: true,
+    media_type: "REELS", video_url: videoUrl, caption, share_to_feed: true, ...rotuloIaInstagram(item),
   }, "IG Reel");
 }
 
-function publicarVideoStoryInstagram(token, videoUrl) {
-  return publicarVideoInstagram(token, { video_url: videoUrl, media_type: "STORIES" }, "IG Story");
+function publicarVideoStoryInstagram(token, videoUrl, item = null) {
+  return publicarVideoInstagram(token, {
+    video_url: videoUrl, media_type: "STORIES", ...rotuloIaInstagram(item),
+  }, "IG Story");
 }
 
 // ════════════════════════════════════════════════════════════════════════════
@@ -468,7 +484,7 @@ async function publicarYouTubeShort(videoPath, caption, editorial = null) {
   const descricao = editorial ? editorial.descricao_youtube : `${caption}\n\n#Shorts #imoveis #mogidascruzes #camposfigueira`;
   const meta = JSON.stringify({
     snippet: { title: tituloFinal, description: descricao, categoryId: "22" },
-    status: { privacyStatus: "public", selfDeclaredMadeForKids: false },
+    status: statusYouTube(editorial),
   });
 
   const boundary = "cfbound" + Date.now();
@@ -1047,7 +1063,7 @@ async function main() {
     codigo,
     data: retryAnterior?.data || new Date().toISOString(),
     formato_principal: formatoPrincipal,
-    trilha: ehCaptacao ? "audio-original-aprovado" : "narracao-remy-aprovada",
+    trilha: ehCaptacao ? "audio-original-aprovado" : itemEditorial?.voz_ia ? "narracao-ia-aprovada" : "narracao-remy-aprovada",
     modelo_video: itemEditorial ? "editorial" : ehCaptacao ? "captacao-profissional-pronta" : "imovel-v2-narrado-30s",
     arquivo_video: arquivoVideo,
     finalidade_video: itemEditorial ? itemEditorial.finalidade : ehCaptacao ? "captacao" : finalidadeVideo,
@@ -1119,7 +1135,7 @@ async function main() {
 
   if (!manterCanalConcluido("ig_story")) {
     try {
-      reg.ig_story = "✅ " + await publicarVideoStoryInstagram(token, videoUrl);
+      reg.ig_story = "✅ " + await publicarVideoStoryInstagram(token, videoUrl, itemEditorial);
     } catch (e) {
       reg.ig_story = "❌ " + e.message;
     }
@@ -1131,7 +1147,7 @@ async function main() {
     reg.ig_reel = "— (alternância: Feed nesta execução)";
   } else if (!manterCanalConcluido("ig_reel")) {
     try {
-      reg.ig_reel = "✅ " + await publicarReelInstagram(token, videoUrl, captionVideo);
+      reg.ig_reel = "✅ " + await publicarReelInstagram(token, videoUrl, captionVideo, itemEditorial);
     } catch (e) { reg.ig_reel = "❌ " + e.message; }
   }
   console.log("  IG Reel :", reg.ig_reel);
@@ -1236,6 +1252,8 @@ if (require.main === module) {
 }
 
 module.exports = {
+  rotuloIaInstagram,
+  statusYouTube,
   avancarPonteiros,
   comRetryRede,
   concluirVideoInstagram,

@@ -17,6 +17,8 @@ const {
   registroPublicacaoCompleta,
   resolverVideoCaptacao,
   resolverVideoImovelPronto,
+  rotuloIaInstagram,
+  statusYouTube,
   tipoAgendado,
 } = require("../scripts/publicar-servidor");
 
@@ -240,4 +242,15 @@ test("locação incompleta continua pendente sem bloquear as ainda não tentadas
   };
   const plano = escolherProximo(manifest, estado, "locacao");
   assert.equal(plano.codigo, "607");
+});
+
+test("vídeo com voz de IA leva o rótulo no Instagram e no YouTube", () => {
+  assert.deepEqual(rotuloIaInstagram({ voz_ia: true }), { is_ai_generated: true });
+  assert.equal(statusYouTube({ voz_ia: true }).containsSyntheticMedia, true);
+});
+
+test("vídeo sem voz de IA não leva rótulo", () => {
+  assert.deepEqual(rotuloIaInstagram({}), {});
+  assert.deepEqual(rotuloIaInstagram(null), {});
+  assert.equal("containsSyntheticMedia" in statusYouTube(null), false);
 });

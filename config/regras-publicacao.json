@@ -2,7 +2,7 @@
   "hora_inicio_brt": 11,
   "hora_fim_brt": 21,
   "maximo_videos_por_dia": 1,
-  "maximo_imoveis_por_semana": 2,
+  "maximo_imoveis_por_semana": 7,
   "exigir_aprovacao": true,
   "facebook_reel_direto": false
 }
