@@ -1,5 +1,5 @@
 {
-  "indice": 300,
+  "indice": 301,
   "publicados": [
     {
       "codigo": "429",
@@ -4012,12 +4012,31 @@
       "ig_reel": "✅ 17975035946962252",
       "youtube": "✅ 4huxU6qxrmg",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CF-620-V3",
+      "data": "2026-12-24T18:06:29.792Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-ia-aprovada",
+      "modelo_video": "editorial",
+      "arquivo_video": "public/videos-voz-nova/CF-620-LOCACAO-V3.mp4",
+      "finalidade_video": "locacao",
+      "titulo": "Sobrado com piscina no condomínio por R$ 2.600/mês em Mogi das Cruzes | Mogi Moderno",
+      "legenda": "R$ 2.600 por mês, com piscina no condomínio.\n\nSobrado para locação no Mogi Moderno, em Mogi das Cruzes: 3 dormitórios (1 suíte), banheira, churrasqueira na própria casa e garagem coberta para 2 carros.\nNo condomínio tem piscina adulto e infantil, quadra, parque infantil, salão de festas para até 100 pessoas e portaria eletrônica.\n\nPiscina ou churrasqueira: por onde começaria o seu fim de semana?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-620\n\n#mogidascruzes #casaparaalugar #mogimoderno #altotiete #aluguel",
+      "fb_feed": "—",
+      "fb_story": "✅ 1364569325743152",
+      "fb_reel": "— (chega pelo compartilhamento do Instagram)",
+      "ig_feed": "—",
+      "ig_story": "✅ 18158757853546722",
+      "ig_reel": "✅ 18116365301251399",
+      "youtube": "✅ u-5QTePw8qY",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 34,
-  "contadorNaoLoc": 164,
+  "contadorNaoLoc": 165,
   "indiceCapt": 0,
-  "contadorFormato": 72
+  "contadorFormato": 73
 }
