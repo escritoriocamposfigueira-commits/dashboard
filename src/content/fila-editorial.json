@@ -1,15 +1,39 @@
 [
   {
-    "id": "CF-620-V3",
+    "id": "CF-584-V4",
+    "finalidade": "venda",
+    "aprovado": true,
+    "voz_ia": true,
+    "codigo_imovel": "CF-584",
+    "arquivo_video": "public/videos-voz-nova/CF-584-VENDA-V4.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/videos-voz-nova/CF-584-VENDA-V4.mp4",
+    "titulo_youtube": "Casa com piscina e 2 saunas em condomínio de Mogi das Cruzes | Parque das Figueiras",
+    "legenda": "Piscina, sauna seca e sauna úmida, dentro da sua própria casa.\n\nCasa em condomínio fechado no Parque das Figueiras, em Mogi das Cruzes, por R$ 1.400.000. São 3 dormitórios (1 suíte), sala com lareira, área gourmet com churrasqueira e forno a lenha, e 2 vagas.\nAceita financiamento bancário, apartamento ou veículo como parte do pagamento.\n\nO que você estrearia primeiro: a piscina ou a sauna?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-584\n\n#mogidascruzes #casaemcondominio #casaavenda #parquedasfigueiras #altotiete",
+    "descricao_youtube": "Casa à venda em condomínio fechado no Parque das Figueiras, Mogi das Cruzes. R$ 1.400.000, 3 dormitórios (1 suíte), piscina, 2 saunas, lareira e área gourmet. Aceita financiamento bancário, apartamento ou veículo como parte do pagamento.\n\nFotos e detalhes: https://www.escritoriocamposfigueira.com.br/imovel/CF-584\nWhatsApp: https://wa.me/551123785643\nRef. CF-584. CRECI 043.649-J\nNarração feita com voz de IA.\n\n#mogidascruzes #casaemcondominio #casaavenda"
+  },
+  {
+    "id": "CF-518-V4",
+    "finalidade": "venda",
+    "aprovado": true,
+    "voz_ia": true,
+    "codigo_imovel": "CF-518",
+    "arquivo_video": "public/videos-voz-nova/CF-518-VENDA-V4.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/videos-voz-nova/CF-518-VENDA-V4.mp4",
+    "titulo_youtube": "Sobrado com 4 dormitórios e jardim: aceita financiamento | Jardim Nathalie, R$ 770.000",
+    "legenda": "Quatro dormitórios, jardim nos fundos, e você pode financiar.\n\nSobrado no Jardim Nathalie, em Mogi das Cruzes, por R$ 770.000. São 4 dormitórios (1 suíte), 2 salas, cozinha, lavabo, lavanderia e garagem para 2 carros.\nAceita financiamento bancário.\n\nCom quatro quartos, o que você faria com o que sobrar: escritório ou quarto de visitas?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-518\n\n#mogidascruzes #sobradoavenda #casaavenda #jardimnathalie #altotiete",
+    "descricao_youtube": "Sobrado à venda no Jardim Nathalie, Mogi das Cruzes. R$ 770.000, 4 dormitórios (1 suíte), 2 salas, lavabo, jardim e 2 vagas. Aceita financiamento bancário.\n\nFotos e detalhes: https://www.escritoriocamposfigueira.com.br/imovel/CF-518\nWhatsApp: https://wa.me/551123785643\nRef. CF-518. CRECI 043.649-J\nNarração feita com voz de IA.\n\n#mogidascruzes #sobradoavenda #casaavenda"
+  },
+  {
+    "id": "CF-620-V4",
     "finalidade": "locacao",
     "aprovado": true,
     "voz_ia": true,
     "codigo_imovel": "CF-620",
-    "arquivo_video": "public/videos-voz-nova/CF-620-LOCACAO-V3.mp4",
-    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/videos-voz-nova/CF-620-LOCACAO-V3.mp4",
-    "titulo_youtube": "Sobrado com piscina no condomínio por R$ 2.600/mês em Mogi das Cruzes | Mogi Moderno",
-    "legenda": "R$ 2.600 por mês, com piscina no condomínio.\n\nSobrado para locação no Mogi Moderno, em Mogi das Cruzes: 3 dormitórios (1 suíte), banheira, churrasqueira na própria casa e garagem coberta para 2 carros.\nNo condomínio tem piscina adulto e infantil, quadra, parque infantil, salão de festas para até 100 pessoas e portaria eletrônica.\n\nPiscina ou churrasqueira: por onde começaria o seu fim de semana?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-620\n\n#mogidascruzes #casaparaalugar #mogimoderno #altotiete #aluguel",
-    "descricao_youtube": "Sobrado em condomínio para locação no Mogi Moderno, Mogi das Cruzes. R$ 2.600 por mês, 3 dormitórios (1 suíte), churrasqueira e 2 vagas cobertas. Condomínio com piscina, quadra, parque infantil e salão de festas.\n\nFotos e detalhes: https://www.escritoriocamposfigueira.com.br/imovel/CF%20-%20620\nWhatsApp: https://wa.me/551123785643\nRef. CF-620. CRECI 043.649-J\nNarração feita com voz de IA.\n\n#mogidascruzes #aluguel #altotiete"
+    "arquivo_video": "public/videos-voz-nova/CF-620-LOCACAO-V4.mp4",
+    "url_video": "https://raw.githubusercontent.com/escritoriocamposfigueira-commits/dashboard/claude/campos-figueira-growth-qmjsux/public/videos-voz-nova/CF-620-LOCACAO-V4.mp4",
+    "titulo_youtube": "Alugue com piscina, quadra e churrasqueira própria | Sobrado no Mogi Moderno, R$ 2.600/mês",
+    "legenda": "Seu fim de semana com piscina, sem sair do condomínio.\n\nSobrado para alugar no Mogi Moderno, em Mogi das Cruzes, por R$ 2.600 por mês. São 3 dormitórios (1 suíte), banheira, churrasqueira só sua e garagem coberta para 2 carros.\nO condomínio tem piscina, quadra, parque infantil, salão de festas e portaria eletrônica.\n\nQuem você chamaria para o primeiro churrasco?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-620\n\n#mogidascruzes #casaparaalugar #mogimoderno #altotiete #aluguel",
+    "descricao_youtube": "Sobrado para locação em condomínio no Mogi Moderno, Mogi das Cruzes. R$ 2.600 por mês, 3 dormitórios (1 suíte), banheira, churrasqueira e 2 vagas cobertas. Piscina, quadra, parque infantil e salão de festas no condomínio.\n\nFotos e detalhes: https://www.escritoriocamposfigueira.com.br/imovel/CF%20-%20620\nWhatsApp: https://wa.me/551123785643\nRef. CF-620. CRECI 043.649-J\nNarração feita com voz de IA.\n\n#mogidascruzes #casaparaalugar #mogimoderno"
   },
   {
     "id": "ENSINO-METRAGEM",
