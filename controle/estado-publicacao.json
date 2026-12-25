@@ -1,5 +1,5 @@
 {
-  "indice": 301,
+  "indice": 302,
   "publicados": [
     {
       "codigo": "429",
@@ -4031,12 +4031,31 @@
       "ig_reel": "✅ 18116365301251399",
       "youtube": "✅ u-5QTePw8qY",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CF-584-V4",
+      "data": "2026-12-25T15:50:02.698Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-ia-aprovada",
+      "modelo_video": "editorial",
+      "arquivo_video": "public/videos-voz-nova/CF-584-VENDA-V4.mp4",
+      "finalidade_video": "venda",
+      "titulo": "Casa com piscina e 2 saunas em condomínio de Mogi das Cruzes | Parque das Figueiras",
+      "legenda": "Piscina, sauna seca e sauna úmida, dentro da sua própria casa.\n\nCasa em condomínio fechado no Parque das Figueiras, em Mogi das Cruzes, por R$ 1.400.000. São 3 dormitórios (1 suíte), sala com lareira, área gourmet com churrasqueira e forno a lenha, e 2 vagas.\nAceita financiamento bancário, apartamento ou veículo como parte do pagamento.\n\nO que você estrearia primeiro: a piscina ou a sauna?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-584\n\n#mogidascruzes #casaemcondominio #casaavenda #parquedasfigueiras #altotiete",
+      "fb_feed": "—",
+      "fb_story": "✅ 1167203689281621",
+      "fb_reel": "— (chega pelo compartilhamento do Instagram)",
+      "ig_feed": "—",
+      "ig_story": "✅ 18183669580379533",
+      "ig_reel": "✅ 18384520246242060",
+      "youtube": "✅ v8-4aniCsHc",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 34,
-  "contadorNaoLoc": 165,
+  "contadorNaoLoc": 166,
   "indiceCapt": 0,
-  "contadorFormato": 73
+  "contadorFormato": 74
 }
