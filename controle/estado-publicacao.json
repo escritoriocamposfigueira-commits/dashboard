@@ -1,5 +1,5 @@
 {
-  "indice": 302,
+  "indice": 303,
   "publicados": [
     {
       "codigo": "429",
@@ -4050,12 +4050,31 @@
       "ig_reel": "✅ 18384520246242060",
       "youtube": "✅ v8-4aniCsHc",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CF-518-V4",
+      "data": "2026-12-26T16:18:35.254Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-ia-aprovada",
+      "modelo_video": "editorial",
+      "arquivo_video": "public/videos-voz-nova/CF-518-VENDA-V4.mp4",
+      "finalidade_video": "venda",
+      "titulo": "Sobrado com 4 dormitórios e jardim: aceita financiamento | Jardim Nathalie, R$ 770.000",
+      "legenda": "Quatro dormitórios, jardim nos fundos, e você pode financiar.\n\nSobrado no Jardim Nathalie, em Mogi das Cruzes, por R$ 770.000. São 4 dormitórios (1 suíte), 2 salas, cozinha, lavabo, lavanderia e garagem para 2 carros.\nAceita financiamento bancário.\n\nCom quatro quartos, o que você faria com o que sobrar: escritório ou quarto de visitas?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-518\n\n#mogidascruzes #sobradoavenda #casaavenda #jardimnathalie #altotiete",
+      "fb_feed": "—",
+      "fb_story": "✅ 1847617519695707",
+      "fb_reel": "— (chega pelo compartilhamento do Instagram)",
+      "ig_feed": "—",
+      "ig_story": "✅ 18296639524288295",
+      "ig_reel": "✅ 18141781333638763",
+      "youtube": "✅ JPPcfN9QHgI",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 34,
-  "contadorNaoLoc": 166,
+  "contadorNaoLoc": 167,
   "indiceCapt": 0,
-  "contadorFormato": 74
+  "contadorFormato": 75
 }
