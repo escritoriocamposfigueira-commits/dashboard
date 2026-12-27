@@ -1,5 +1,5 @@
 {
-  "indice": 303,
+  "indice": 304,
   "publicados": [
     {
       "codigo": "429",
@@ -4069,12 +4069,31 @@
       "ig_reel": "✅ 18141781333638763",
       "youtube": "✅ JPPcfN9QHgI",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CF-572-V4",
+      "data": "2026-12-27T16:57:52.397Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-ia-aprovada",
+      "modelo_video": "editorial",
+      "arquivo_video": "public/videos-voz-nova/CF-572-VENDA-V4.mp4",
+      "finalidade_video": "venda",
+      "titulo": "Duas casas, piscina de 11 metros e jacuzzi | Mogi Moderno, R$ 1.500.000",
+      "legenda": "Uma piscina de 11 metros, com bar molhado e jacuzzi. E ela é só sua.\n\nDuas casas no mesmo terreno, no Mogi Moderno, em Mogi das Cruzes, por R$ 1.500.000. A principal tem 3 quartos com sacada, sendo 1 suíte com closet. Nos fundos, churrasqueira, forno de pizza e sala de jogos. Tem energia solar e espaço para até 10 carros.\nAceita carro e apartamento de 3 dormitórios como parte do pagamento.\n\nQuem você levaria para o primeiro mergulho?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-572\n\n#mogidascruzes #casacompiscina #casaavenda #mogimoderno #altotiete",
+      "fb_feed": "—",
+      "fb_story": "✅ 1485023487120478",
+      "fb_reel": "— (chega pelo compartilhamento do Instagram)",
+      "ig_feed": "—",
+      "ig_story": "✅ 18062983685807151",
+      "ig_reel": "✅ 18135607033851846",
+      "youtube": "✅ koqxTG-7lNU",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 34,
-  "contadorNaoLoc": 167,
+  "contadorNaoLoc": 168,
   "indiceCapt": 0,
-  "contadorFormato": 75
+  "contadorFormato": 76
 }
