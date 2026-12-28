@@ -1,5 +1,5 @@
 {
-  "indice": 304,
+  "indice": 305,
   "publicados": [
     {
       "codigo": "429",
@@ -4088,12 +4088,31 @@
       "ig_reel": "✅ 18135607033851846",
       "youtube": "✅ koqxTG-7lNU",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CF-594-V4",
+      "data": "2026-12-28T18:37:04.789Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-ia-aprovada",
+      "modelo_video": "editorial",
+      "arquivo_video": "public/videos-voz-nova/CF-594-VENDA-V4.mp4",
+      "finalidade_video": "venda",
+      "titulo": "Sobrado com 4 dormitórios e até 5 vagas: dá para financiar | Jardim Maricá, R$ 600.000",
+      "legenda": "Quatro dormitórios e garagem para até 5 carros. E você pode financiar.\n\nSobrado no Jardim Maricá, em Mogi das Cruzes, por R$ 600.000. São 4 dormitórios, 3 banheiros, área gourmet com churrasqueira, quintal e escada externa independente.\nAceita financiamento bancário.\n\nO que falta hoje na sua casa: quarto ou vaga na garagem?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-594\n\n#mogidascruzes #sobradoavenda #casaavenda #jardimmarica #altotiete",
+      "fb_feed": "—",
+      "fb_story": "✅ 1436130948598560",
+      "fb_reel": "— (chega pelo compartilhamento do Instagram)",
+      "ig_feed": "—",
+      "ig_story": "✅ 18024067793986695",
+      "ig_reel": "✅ 17956337370055015",
+      "youtube": "✅ wSpdUEv5hZo",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 34,
-  "contadorNaoLoc": 168,
+  "contadorNaoLoc": 169,
   "indiceCapt": 0,
-  "contadorFormato": 76
+  "contadorFormato": 77
 }
