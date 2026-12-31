@@ -1,5 +1,5 @@
 {
-  "indice": 307,
+  "indice": 308,
   "publicados": [
     {
       "codigo": "429",
@@ -4145,12 +4145,31 @@
       "ig_reel": "✅ 18042861809885384",
       "youtube": "✅ nSrc6ufrjQI",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CF-513-V4",
+      "data": "2026-12-31T17:52:32.287Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-ia-aprovada",
+      "modelo_video": "editorial",
+      "arquivo_video": "public/videos-voz-nova/CF-513-VENDA-V4.mp4",
+      "finalidade_video": "venda",
+      "titulo": "Casa com piscina, churrasqueira e sala de jogos | Parque Morumbi, R$ 800.000",
+      "legenda": "Piscina, churrasqueira e sala de jogos, sem sair de casa.\n\nCasa no Parque Morumbi, em Mogi das Cruzes, por R$ 800.000. São 3 dormitórios (1 suíte), salas integradas, cozinha americana, área gourmet, piscina e garagem coberta para 3 carros com portão automático.\nAceita financiamento bancário e terreno como parte do pagamento.\n\nQuem você chamaria para o primeiro churrasco?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-513\n\n#mogidascruzes #altotiete #casacompiscina #casaavenda #parquemorumbi",
+      "fb_feed": "—",
+      "fb_story": "✅ 1974783710552738",
+      "fb_reel": "— (chega pelo compartilhamento do Instagram)",
+      "ig_feed": "—",
+      "ig_story": "✅ 17971001256230690",
+      "ig_reel": "✅ 18186749965439226",
+      "youtube": "✅ 8hSkpMYeHO0",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 34,
-  "contadorNaoLoc": 171,
+  "contadorNaoLoc": 172,
   "indiceCapt": 0,
-  "contadorFormato": 79
+  "contadorFormato": 80
 }
