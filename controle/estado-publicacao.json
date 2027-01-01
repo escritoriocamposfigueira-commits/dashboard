@@ -1,5 +1,5 @@
 {
-  "indice": 308,
+  "indice": 309,
   "publicados": [
     {
       "codigo": "429",
@@ -4164,12 +4164,31 @@
       "ig_reel": "✅ 18186749965439226",
       "youtube": "✅ 8hSkpMYeHO0",
       "tiktok": "— (TikTok pausado)"
+    },
+    {
+      "codigo": "CF-596-V4",
+      "data": "2027-01-01T18:09:08.791Z",
+      "formato_principal": "reel",
+      "trilha": "narracao-ia-aprovada",
+      "modelo_video": "editorial",
+      "arquivo_video": "public/videos-voz-nova/CF-596-VENDA-V4.mp4",
+      "finalidade_video": "venda",
+      "titulo": "Sobrado com 4 suítes e churrasqueira | Jardim Camila, R$ 750.000",
+      "legenda": "Quatro quartos, e cada um com o seu próprio banheiro.\n\nSobrado no Jardim Camila, em Mogi das Cruzes, por R$ 750.000. São 4 suítes (1 com banheira), sala em 2 ambientes, copa e cozinha com churrasqueira, 2 varandas grandes e garagem para até 3 carros.\nParcelamento direto com o escritório. Aceita veículo e apartamento de 3 dormitórios como parte do pagamento.\n\nNa sua casa também tem fila para o banho?\n\n💬 Comente IMOVEL para receber as informações.\n📲 WhatsApp (11) 2378-5643\nCRECI 043.649-J · Ref. CF-596\n\n#mogidascruzes #altotiete #sobradoavenda #casaavenda #jardimcamila",
+      "fb_feed": "—",
+      "fb_story": "✅ 1328535259795808",
+      "fb_reel": "— (chega pelo compartilhamento do Instagram)",
+      "ig_feed": "—",
+      "ig_story": "✅ 18151837441727990",
+      "ig_reel": "✅ 18136363585695631",
+      "youtube": "✅ 3z17Bk26afk",
+      "tiktok": "— (TikTok pausado)"
     }
   ],
   "tentativas": 0,
   "observacao": "Fila de vendas reiniciada em 03/08/2026 para aplicar a prioridade comercial; deduplicação de 30 horas protege reruns e falhas.",
   "indiceVenda": 34,
-  "contadorNaoLoc": 172,
+  "contadorNaoLoc": 173,
   "indiceCapt": 0,
-  "contadorFormato": 80
+  "contadorFormato": 81
 }
